@@ -277,6 +277,29 @@ aih join</code></pre>
 </section>
 
 
+<section id="client-only" class="quick-install" aria-labelledby="client-only-heading">
+  <div class="compact-wrap">
+    <div class="install-heading">
+      <h2 id="client-only-heading">Client-only CLI for macOS</h2>
+    </div>
+    <p>Connect to an AIHerd already running on another machine. Homebrew installs only the signed <code>aihc</code> executable.</p>
+    <div class="install-command">
+      <pre><code id="aihc-install-cmd">brew install aiherd-dev/aiherd/aihc</code></pre>
+      <button type="button" data-target="aihc-install-cmd" aria-label="Copy the client-only install command" title="Copy" class="copy-command">⧉</button>
+    </div>
+    <p class="install-requirements">Homebrew · macOS 14+ · Apple Silicon or Intel</p>
+    <details class="install-details">
+      <summary>Connect to a herd</summary>
+      <div class="install-detail-copy">
+        <p>Run <code>aihc conn list</code> to find pairings already saved on this Mac.</p>
+        <p>For a new connection, copy a pairing link from the running herd and run <code>aihc conn add --name workstation</code> on your Mac. Approve the pairing on the herd, then connect with <code>aihc ssh workstation</code>.</p>
+        <p>Update with <code>brew upgrade --cask aiherd-dev/aiherd/aihc</code>.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+
 <section id="beta" class="mobile-setup" aria-labelledby="phone-setup-heading">
   <div class="compact-wrap">
     <h2 id="phone-setup-heading">Get the mobile app</h2>
