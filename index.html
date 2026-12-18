@@ -253,25 +253,8 @@ aih login</code></pre>
       </details>
     </div>
     <div id="windows-install" role="tabpanel" aria-labelledby="windows-tab" hidden>
-      <div class="install-command">
-        <pre><code id="windows-install-cmd">irm https://aiherd.dev/install.ps1 | iex</code></pre>
-        <button type="button" data-target="windows-install-cmd" aria-label="Copy the Windows install command" title="Copy" class="copy-command">⧉</button>
-      </div>
-      <p class="install-requirements">PowerShell as Administrator · x64 Windows 10 1809+ / Server 2019+</p>
-      <details class="install-details">
-        <summary>Setup, pairing &amp; updates</summary>
-        <div class="install-detail-copy">
-          <p>The installer verifies the download checksum, installs into Program Files, and starts the service at boot. Run the install command again to upgrade.</p>
-          <p>Keep PowerShell elevated to sign in and pair your phone. Complete browser sign-in, then scan the QR code and approve pairing in the terminal.</p>
-          <div class="install-command">
-            <pre><code id="windows-login-cmd">aih login
-aih join</code></pre>
-            <button type="button" data-target="windows-login-cmd" aria-label="Copy the Windows sign-in and pairing commands" title="Copy" class="copy-command">⧉</button>
-          </div>
-          <p>During installation, choose View to see your terminals or Control to also send input from paired devices. Then open AIHerd from the Start menu. Live shows existing Windows Terminal tabs running under your ordinary Windows account. Upgrades keep existing phone pairings. RDP must already be enabled. Model summaries are not available on Windows.</p>
-          <p><a href="install.ps1">Read the installer</a> · <a href="https://github.com/aiherd-dev/homebrew-aiherd/releases">Release downloads</a></p>
-        </div>
-      </details>
+      <a class="primary-action" href="https://github.com/aiherd-dev/homebrew-aiherd/releases/latest/download/aiherd-x86_64-windows-setup.exe">Download AIHerd for Windows</a>
+      <p class="install-requirements">x64 Windows 10 (1809+) or Windows 11 · Installs for your account without administrator rights</p>
     </div>
   </div>
 </section>
